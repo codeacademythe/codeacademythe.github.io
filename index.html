@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Code Academy</title>
+<meta name="claude:search" content="Portfólio da The Code Academy e do fundador, Prof. Robert Kennedy. Apresenta serviços de inteligência artificial, projetos, palestras, docência e contatos. Página única, institucional, em azul-marinho com detalhes em ouro.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* azul-marinho institucional, ouro só como marcação; título da seção à esquerda, conteúdo à direita */
+:root{--noite:#0a1a33;--tinta:#10264a;--texto:#37465e;--papel:#f4f6f9;--branco:#fff;--linha:#d3dbe6;--ouro:#e3ac3c;--azul:#1d5c9e;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--papel);color:var(--texto);font:400 1.06rem/1.65 "Public Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;color:var(--tinta);line-height:1.08;text-wrap:balance}
+h3{font-size:1.25rem}
+a{color:var(--azul);text-underline-offset:4px}
+a:focus-visible,video:focus-visible,.trilho:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+img,video{display:block;max-width:100%}
+ul,ol{list-style:none}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;scroll-margin-top:0}
+.duas{display:grid;grid-template-columns:280px minmax(0,1fr);gap:48px;align-items:start}
+.duas h2{font-size:2.3rem;font-weight:700;border-top:5px solid var(--ouro);padding-top:18px}
+@media(max-width:860px){.duas{grid-template-columns:minmax(0,1fr);gap:28px}section{padding:64px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>
+.topo{background:var(--noite);color:#c9d5e8}
+nav.w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding-top:22px;padding-bottom:22px;border-bottom:1px solid #ffffff22}
+nav b{color:#fff}
+nav ul{display:flex;flex-wrap:wrap;gap:6px 26px}
+nav a{color:#c9d5e8;text-decoration:none}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center;padding-top:64px;padding-bottom:72px}
+h1{color:#fff;font-size:clamp(2.2rem,4.6vw,3.4rem);font-weight:700;letter-spacing:-.02em;line-height:1.05}
+.lema{font:500 clamp(1.35rem,2.6vw,1.9rem)/1.25 "Bricolage Grotesque",sans-serif;color:#fff;margin:30px 0 14px;max-width:24ch;border-left:5px solid var(--ouro);padding-left:18px}
+.hero p{max-width:52ch}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.bt{padding:14px 24px;border-radius:3px;font-weight:600;text-decoration:none;border:2px solid #ffffff66;color:#fff}
+.bt.p{background:var(--ouro);border-color:var(--ouro);color:var(--noite)}
+.bt:hover{border-color:#fff}
+.retrato{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:45% center;border-radius:200px 200px 4px 4px}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid #ffffff22}
+.nums div{padding:26px 24px 32px 0}
+.nums strong{display:block;font:700 3.2rem/1 "Bricolage Grotesque",sans-serif;color:#fff;margin-bottom:6px;font-variant-numeric:tabular-nums}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);gap:40px}.retrato{max-width:420px;border-radius:160px 160px 4px 4px}.nums{grid-template-columns:1fr}.nums div{padding:18px 0}}
+</style>
+<style>
+nav.w{justify-content:flex-end}
+.marca{width:112px}
+.logo{position:relative;width:min(460px,100%);aspect-ratio:605/224;margin-bottom:34px}
+.logo img{position:absolute;inset:0;width:100%}
+@keyframes sobe{from{opacity:0;transform:translateY(24px)}}
+@keyframes da-esq{from{opacity:0;transform:translateX(-22%)}}
+@keyframes da-dir{from{opacity:0;transform:translateX(22%)}}
+@keyframes risco{from{opacity:0;clip-path:inset(100% 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes arco{from{opacity:0;clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+.logo img{animation:sobe .7s ease-out both}
+.logo .esq{animation:da-esq .9s .45s cubic-bezier(.2,.9,.2,1) both}
+.logo .dir{animation:da-dir .9s .45s cubic-bezier(.2,.9,.2,1) both}
+.logo .barra{animation:risco .5s 1.15s ease-out both}
+.lema{animation:sobe .8s .4s ease-out both}
+.hero p:not(.lema){animation:sobe .8s .52s ease-out both}
+.botoes{animation:sobe .8s .64s ease-out both}
+.retrato{animation:arco 1.1s .3s cubic-bezier(.2,.8,.2,1) backwards}
+.bt,.equipe img,.trilho img,.destaque{transition:transform .25s,box-shadow .25s,border-color .25s}
+.bt:hover,.equipe li:hover img,.trilho img:hover{transform:translateY(-5px)}
+.destaque:hover{box-shadow:0 18px 36px #0a1a3340}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+<nav class="w"><ul><li><a href="#servicos">Serviços</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#trajetoria">Trajetória</a></li><li><a href="#code">Equipe</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+<div class="w hero">
+<div>
+<h1 class="logo" aria-label="The Code Academy"><img src="logo-texto.png" alt=""><img class="esq" src="logo-esq.png" alt=""><img class="barra" src="logo-barra.png" alt=""><img class="dir" src="logo-dir.png" alt=""></h1>
+<p class="lema">Inteligência Artificial aplicada à gestão, com capacitação e suporte.</p>
+<p>Criamos sistemas e assistentes de IA e preparamos as pessoas que vão usá-los. Trabalhamos com órgãos públicos, escritórios jurídicos, escolas e empresas, a partir de Teresina, Piauí.</p>
+<div class="botoes"><a class="bt p" href="https://wa.me/5586994017619" target="_blank" rel="noopener">Conversar no WhatsApp</a><a class="bt" href="#projetos">Ver projetos</a></div>
+</div>
+<img class="retrato" src="robert.jpg" alt="Robert Kennedy à mesa de trabalho com o logotipo da The Code Academy">
+</div>
+<div class="w"><div class="nums">
+<div><strong>200+</strong>pessoas capacitadas em inteligência artificial</div>
+<div><strong>10+</strong>empresas e escritórios de advocacia atendidos</div>
+</div></div>
+</header>
+
+<style>
+#servicos{background:var(--branco)}
+.servicos li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px 32px;padding:26px 0;border-bottom:1px solid var(--linha)}
+.servicos li:first-child{padding-top:0}
+.servicos h3{font-size:1.65rem;font-weight:500}
+.entrega{margin:52px 0 22px}
+.passos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:p}
+.passos li{counter-increment:p;border-top:2px solid var(--tinta);padding:30px 18px 0 0;position:relative;font-weight:600;color:var(--tinta);line-height:1.4}
+.passos li::before{content:counter(p);position:absolute;top:-19px;left:0;width:36px;height:36px;border-radius:50%;background:var(--tinta);color:#fff;display:grid;place-items:center}
+@media(max-width:600px){.servicos li{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:minmax(0,1fr);gap:30px}}
+</style>
+<section id="servicos"><div class="w duas">
+<h2>O que nós fazemos</h2>
+<div>
+<ul class="servicos">
+<li><h3>Sistemas sob medida</h3><p>Do problema ao sistema funcionando, para automatizar rotinas e apoiar decisões.</p></li>
+<li><h3>Skills e assistentes de IA</h3><p>Assistentes que seguem o método da sua equipe em tarefas repetitivas.</p></li>
+<li><h3>Capacitação em IA</h3><p>Cursos, oficinas e palestras, com destaque para gestão pública, programação, dados e criação de jogos.</p></li>
+<li><h3>Consultoria</h3><p>Orientação para aplicar IA em órgãos públicos, escritórios, escolas e empresas.</p></li>
+</ul>
+<h3 class="entrega">Como um sistema é entregue</h3>
+<ol class="passos"><li>Diagnóstico do problema</li><li>Desenvolvimento e implantação</li><li>Treinamento da equipe</li><li>Suporte e manutenção</li></ol>
+</div>
+</div></section>
+
+<style>
+.destaque{background:var(--tinta);color:#d3deef;padding:40px;border-radius:4px}
+.destaque h3{color:#fff;font-size:clamp(2rem,4vw,3rem);font-weight:700;margin-bottom:16px}
+.destaque p{max-width:60ch}
+.destaque a{color:var(--ouro);font-weight:600;display:inline-block;margin-top:22px}
+.outro{padding:32px 0;border-bottom:1px solid var(--linha)}
+.outro h3{font-size:1.8rem;margin-bottom:8px}
+.outro p{max-width:62ch}
+.nota{margin-top:20px;font-size:.95rem}
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.areas li{padding:28px 0;border-bottom:1px solid var(--linha)}
+.areas span{display:block;color:var(--azul);font-weight:600;margin-bottom:6px}
+.areas h3{margin-bottom:8px}
+@media(max-width:700px){.areas{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.destaque{padding:26px}}
+</style>
+<section id="projetos"><div class="w duas">
+<h2>Projetos</h2>
+<div>
+<article class="destaque"><h3>Turismo Piauí Inteligente</h3><p>Sob coordenação do Prof. Robert Kennedy em 2026, o ecossistema reúne 14 IAs especializadas para os 7 polos turísticos do estado, em áreas como promoção de destinos, roteiros e produção de conteúdo. Projeto aprovado no Sistema de Incentivo Estadual ao Turismo (Sietur).</p><a href="https://www.pi.gov.br/turismo-piaui-inteligente-destaca-uso-da-ia-e-apresenta-solucoes-inovadoras-para-fortalecer-o-setor-no-estado/" target="_blank" rel="noopener">Ler no portal do Governo do Piauí</a></article>
+<article class="outro"><h3>Veredictum AI</h3><p>IA jurídica para licitações e compras públicas, criada por um aluno da Code Academy e usada em escritórios de advocacia.</p></article>
+<ul class="areas"><li><span>Ciência de dados</span><h3>Laboratório de visualização de dados</h3><p>Ambiente interativo para aulas de ciência de dados, em que o aluno explora gráficos na prática.</p></li><li><span>Segurança e consumidor</span><h3>Dados e IA para órgãos públicos</h3><p>Painéis e materiais institucionais sobre dados e IA para apoiar a análise e a decisão na defesa do consumidor.</p></li><li><span>Restaurantes</span><h3>Gestão de equipe e cozinha</h3><p>Painel de RH, escala de funcionários e controle de validade com etiquetas e código de barras.</p></li><li><span>Educação</span><h3>Tecnologia para escolas</h3><p>Site institucional para colégio e oficinas de IA para professores.</p></li></ul>
+<p class="nota">Nomes de clientes e detalhes dos sistemas são confidenciais.</p>
+</div>
+</div></section>
+
+<style>
+#trajetoria{background:var(--branco)}
+.grupo{margin:0 0 14px;font-size:1.5rem}
+.lista{margin-bottom:48px}
+.lista li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:4px 32px;padding:18px 0;border-top:1px solid var(--linha)}
+.lista b{color:var(--tinta);line-height:1.4}
+.palco{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:end;margin-bottom:56px}
+.palco video{width:100%;border-radius:4px;background:#000}
+.palco h3{margin-bottom:8px}
+.trilho{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:18px;padding-bottom:10px}
+.trilho img{flex:0 0 min(300px,80%);scroll-snap-align:start;border-radius:4px;align-self:flex-start}
+@media(max-width:700px){.lista li,.palco{grid-template-columns:minmax(0,1fr)}.palco video{max-width:300px}}
+</style>
+<section id="trajetoria"><div class="w duas">
+<h2>Trajetória do fundador</h2>
+<div>
+<h3 class="grupo">Formação</h3>
+<ul class="lista">
+<li><b>The University of Texas at Austin, 2023 a 2024</b><span>Post Graduate Program in Data Science &amp; Business Analytics</span></li>
+<li><b>The University of British Columbia, 2024</b><span>AI for Teachers</span></li>
+<li><b>IFPI, 2022 a 2023</b><span>Especialização em Ensino de Matemática</span></li>
+<li><b>Academy Space, 2020 a 2021</b><span>Pós-graduação em Astronomia</span></li>
+<li><b>Universidade Estadual do Piauí, 2015 a 2019</b><span>Licenciatura em Física</span></li>
+<li><b>ENAP, 2019 a 2023</b><span>Governança de Dados e Visualização de Dados Aplicada à Transformação Digital</span></li>
+<li><b>Outros cursos, 2021</b><span>Data Science (Alura), Neuropedagogia (UEMA) e liderança (PUCRS)</span></li>
+</ul>
+<h3 class="grupo">Docência</h3>
+<ul class="lista">
+<li><b>ALEPI, Escola do Legislativo Prof. Wilson Brandão</b><span>Professor de pós-graduação</span></li>
+<li><b>ESA-PI (OAB-PI), 2025</b><span>IA generativa em compras públicas e licitações, curso prático ao lado de Maykol Crhistian. <a href="https://180graus.com/blog-geral/modulo-final-da-esa-traz-inovacao-com-ia-em-licitacoes-e-contratos/" target="_blank" rel="noopener">Ver chamada no 180graus</a></span></li>
+<li><b>MBA Elite Jurídica</b><span>Tecnologia, IA e ferramentas digitais para escritórios</span></li>
+<li><b>Ensino básico, técnico e superior</b><span>Matemática, Física, Programação e Ciência de Dados</span></li>
+</ul>
+<h3 class="grupo">Palestras</h3>
+<ul class="lista">
+<li><b>Esperantina-PI, dezembro de 2026</b><span>Inovação aplicada na gestão pública: IA e dados</span></li>
+<li><b>Picos Geek Show, novembro de 2026</b><span>IA na criação de jogos, em Picos-PI</span></li>
+<li><b>NUFPERPI / UESPI</b><span>O engenheiro do futuro: IA, dados e energias renováveis</span></li>
+<li><b>Eventos do Sebrae</b><span>Palestrante de Inteligência Artificial</span></li>
+</ul>
+<div class="palco">
+<video id="v" src="palestra.mp4" poster="palco.jpg" muted loop playsinline controls preload="metadata"></video>
+<div><h3>No palco do Picos Geek Show</h3><p>Trecho da palestra sobre o uso de IA na criação de jogos.</p></div>
+</div>
+<h3>IA na prática jurídica, no MBA Elite Jurídica</h3>
+<div class="trilho" tabindex="0" aria-label="Fotos da aula, role para o lado"><img src="aula-1.jpg" alt="Aula sobre IA na prática jurídica"><img src="aula-2.jpg" alt="Alunos assistindo à aula"><img src="aula-3.jpg" alt="Alunas usando ferramentas digitais no notebook"><img src="aula-4.jpg" alt="Foto coletiva da turma do MBA"></div>
+</div>
+</div></section>
+
+<style>
+#code{background:var(--noite);color:#c9d5e8}
+#code h2,#code h3{color:#fff}
+#code a{color:var(--ouro)}
+.intro{font-size:1.25rem;max-width:58ch;margin-bottom:36px}
+.frentes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-bottom:64px}
+.frentes h3{margin-bottom:8px}
+.equipe{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:30px 20px;margin:20px 0 48px}
+.equipe.socios{grid-template-columns:repeat(2,minmax(0,250px))}
+.apres{max-width:62ch;margin-top:8px}
+.equipe img{width:100%;aspect-ratio:5/7;object-fit:cover;border-radius:100px 100px 4px 4px;margin-bottom:14px}
+.equipe.socios img{border-radius:130px 130px 4px 4px}
+.equipe b{display:block;color:#fff;line-height:1.3}
+.equipe span{display:block;font-size:.92rem;line-height:1.4;margin-top:3px}
+@media(max-width:700px){.frentes{grid-template-columns:minmax(0,1fr)}.equipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="code"><div class="w duas">
+<h2>The Code Academy</h2>
+<div>
+<p class="intro">Somos uma equipe que une ensino e desenvolvimento. Entendemos o problema, construímos a solução com inteligência artificial e ciência de dados e capacitamos quem vai usá-la.</p>
+<div class="frentes">
+<div><h3>Educação em IA e Maker</h3><p>Aprendizagem por projetos, cultura maker e treinamentos práticos.</p></div>
+<div><h3>LegalTech</h3><p>Assistentes jurídicos, jurimetria e análise de editais e contratos.</p></div>
+<div><h3>Dados e automação</h3><p>Dashboards, modelagem preditiva, agentes de IA e integrações por API.</p></div>
+</div>
+<h3>Fundador</h3>
+<ul class="equipe socios"><li><img src="robert.jpg" alt="Robert Kennedy"><b>Robert Kennedy</b><span>Físico pela UESPI, com pós em Ciência de Dados pela University of Texas at Austin. Cria sistemas sob medida, assistentes e skills de IA, painéis de dados e automações. Professor de pós-graduação na ALEPI, ensina IA aplicada ao Direito na ESA-PI e leciona Física, Matemática e Programação. Palestrante do Sebrae e consultor de escolas, empresas e órgãos públicos. Coordenou o Turismo Piauí Inteligente.</span></li></ul>
+<h3>Equipe</h3>
+<p class="apres">Daqui saiu a Veredictum, IA de licitações criada por um aluno. Na mesma equipe, advogado, professor e desenvolvedores trabalham lado a lado.</p>
+<ul class="equipe"><li><img src="eq-joaoricardo.jpg" alt="João Ricardo Angeline"><b>João Ricardo Angeline</b><span>Advogado. Coordenador de Inovação e Inteligência Jurídica da ESA-PI.</span></li><li><img src="eq-joseribamar.jpg" alt="José Ribamar"><b>José Ribamar</b><span>Desenvolvedor da Veredictum. Estuda Sistemas para Internet na UESPI. PHP, Java e Python.</span></li><li><img src="eq-rogerio.jpg" alt="Rogério Neto"><b>Rogério Neto</b><span>Monta computadores e entende de hardware. Prepara-se para Engenharia de Software.</span></li><li><img src="eq-eufy.jpg" alt="Eufy"><b>Eufy</b><span>Estuda Engenharia da Computação com IA. Cria modelos de machine learning e automações.</span></li><li><img src="eq-joaoh.jpg" alt="João H Soares"><b>João H Soares</b><span>Full stack. Trabalhou na engenharia do site da Code Academy e escreve no blog.</span></li><li><img src="eq-gabriel.jpg" alt="Gabriel"><b>Gabriel</b><span>Programador em formação. Leva o código para além da própria área.</span></li><li><img src="eq-guilherme.jpg" alt="Guilherme"><b>Guilherme</b><span>Desenvolvedor em formação. Tira ideias do papel escrevendo código.</span></li></ul>
+<a href="https://code-academy-the.netlify.app" target="_blank" rel="noopener">Visitar o site da Code Academy</a>
+</div>
+</div></section>
+
+<style>
+.contato h2{font-size:clamp(2.4rem,6vw,4.4rem);max-width:16ch;margin-bottom:36px}
+.contatos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.contatos li{border-top:2px solid var(--tinta);padding:18px 0 28px;overflow-wrap:anywhere}
+.contatos a{display:block;font:500 clamp(1.15rem,2.4vw,1.7rem)/1.3 "Bricolage Grotesque",sans-serif;color:var(--tinta)}
+footer{background:var(--noite);color:#c9d5e8;padding:24px 0;font-size:.92rem}
+@media(max-width:700px){.contatos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contato" class="contato"><div class="w">
+<h2>Vamos conversar sobre o seu problema</h2>
+<ul class="contatos">
+<li>WhatsApp<a href="https://wa.me/5586994017619" target="_blank" rel="noopener">(86) 99401-7619</a></li>
+<li>E-mail<a href="mailto:codeacademythe@outlook.com">codeacademythe@outlook.com</a></li>
+<li>Instagram<a href="https://www.instagram.com/prof.robertk/" target="_blank" rel="noopener">@prof.robertk</a></li>
+<li>LinkedIn<a href="https://www.linkedin.com/in/profrobertkennedy/" target="_blank" rel="noopener">profrobertkennedy</a></li>
+<li>Como chegar<a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Tabeli%C3%A3o+Jos%C3%A9+Bas%C3%ADlio%2C+690%2C+J%C3%B3quei%2C+Teresina-PI" target="_blank" rel="noopener">Rua Tabelião José Basílio, 690, Jóquei, Teresina-PI</a></li>
+</ul>
+</div></section>
+<footer><div class="w">The Code Academy, Teresina, Piauí</div></footer>
+<style>
+/* layout compacto: título em cima, conteúdo na largura toda */
+section{padding:56px 0}
+.duas{display:block}
+.duas h2{display:inline-block;margin-bottom:30px;padding-top:12px;font-size:2rem}
+.hero{padding-top:28px;padding-bottom:36px;align-items:center}
+.retrato{aspect-ratio:1/1;max-width:500px;justify-self:end}
+nav.w{padding-top:14px;padding-bottom:14px}
+.nums div{padding:18px 24px 22px 0}
+.servicos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.servicos li,.servicos li:first-child{display:block;padding:18px 0;border-top:1px solid var(--linha);border-bottom:0}
+.entrega{margin:28px 0 22px}
+.destaque{padding:32px}
+.destaque p{max-width:85ch}
+.outro{padding:22px 0}
+.areas{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:24px}
+.areas li{padding:20px 0}
+.lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;margin-bottom:28px}
+.lista li{display:block;padding:14px 0}
+.lista li b{display:block}
+.palco{align-items:center;margin-bottom:32px;grid-template-columns:220px minmax(0,1fr)}
+.trilho img{flex:0 0 calc(25% - 11px);min-width:220px}
+.frentes{margin-bottom:36px}
+.equipe{grid-template-columns:repeat(7,minmax(0,1fr));margin:16px 0 32px}
+.equipe.socios{grid-template-columns:minmax(0,1fr);max-width:720px}
+.equipe.socios li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+.equipe.socios img{grid-row:span 2;margin:0;border-radius:70px 70px 4px 4px}
+.equipe.socios b{align-self:end}
+.equipe.socios span{align-self:start}
+.contato h2{font-size:2.4rem;max-width:none;margin-bottom:24px}
+.contatos{grid-template-columns:repeat(3,minmax(0,1fr))}
+.contatos li{padding:14px 0 18px}
+.contatos a{font-size:1.15rem}
+@media(max-width:900px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}.equipe{grid-template-columns:repeat(3,minmax(0,1fr))}.contatos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){section{padding:40px 0}.retrato{justify-self:start}.servicos,.areas,.lista,.palco,.contatos,.equipe.socios{grid-template-columns:minmax(0,1fr)}.equipe{grid-template-columns:repeat(2,minmax(0,1fr))}.nums{grid-template-columns:repeat(2,1fr)}}
+</style>
+<script>
+var v=document.getElementById('v');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){v.play().catch(function(){});}
+</script>
+<script>
+(function(){
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+function ao(els,fn){var o=new IntersectionObserver(function(es){var k=0;es.forEach(function(e){if(e.isIntersecting){o.unobserve(e.target);fn(e.target,k++)}})},{threshold:.15});els.forEach(function(el){o.observe(el)})}
+ao(document.querySelectorAll('section h2,.servicos li,.destaque,.outro,.areas li,.lista li,.palco,.trilho,.frentes>div,.equipe li,.contatos li'),function(el,k){el.animate([{opacity:0,transform:'translateY(28px)'},{opacity:1,transform:'none'}],{duration:600,delay:k*90,easing:'ease-out',fill:'backwards'})});
+ao(document.querySelectorAll('.passos'),function(el){[].forEach.call(el.children,function(li,i){li.animate([{opacity:0,transform:'translateX(-24px)'},{opacity:1,transform:'none'}],{duration:450,delay:i*220,fill:'backwards'})})});
+ao(document.querySelectorAll('.nums strong'),function(el){var fim=el.textContent,n=parseInt(fim,10),suf=fim.replace(String(n),''),t0;function passo(t){t0=t0||t;var x=Math.min((t-t0)/1300,1);el.textContent=Math.round(n*(1-Math.pow(1-x,3)))+suf;if(x<1)requestAnimationFrame(passo)}requestAnimationFrame(passo)});
+})();
+</script>
+</body>
+</html>
